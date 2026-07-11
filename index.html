@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BirSON Electricity — Energía de respaldo en Las Galeras, Samaná</title>
+<meta name="description" content="Sistemas de respaldo con baterías LiFePO4 e inversores, instalación profesional incluida. Las Galeras, Samaná, República Dominicana.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101410'/%3E%3Cpath d='M18 4 8 18h6l-2 10 12-15h-7z' fill='%234cbf5e'/%3E%3C/svg%3E">
+<!-- Vista previa del enlace en WhatsApp/Facebook. IMPORTANTE: después de publicar en Vercel, reemplazar TU-URL.vercel.app con la URL real -->
+<meta property="og:title" content="BirSON Electricity — No más apagones en Las Galeras">
+<meta property="og:description" content="Sistemas de respaldo LiFePO4 con instalación profesional incluida. Precio todo incluido desde RD$115,000. Electricista certificado en Samaná.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://TU-URL.vercel.app">
+<meta property="og:image" content="https://TU-URL.vercel.app/img/instalacion-3.jpg"><style>
+  @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Public+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+  :root{
+    --ink:#101410;            /* green-tinted near black */
+    --palm:#2d7a3a;           /* brand green */
+    --palm-bright:#4cbf5e;
+    --sand:#faf7f0;           /* sun-bleached background */
+    --amber:#f2a93b;          /* apagón / energy accent */
+    --wa:#25d366;
+    --line:#e4ded2;
+    --gray:#5a5f58;
+    --radius:10px;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Public Sans',sans-serif;background:var(--sand);color:var(--ink);line-height:1.55}
+  h1,h2,h3{font-family:'Big Shoulders Display',sans-serif;line-height:1.02;letter-spacing:.01em}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+  img{max-width:100%}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:60px;border-bottom:2px solid var(--palm)}
+  .logo{font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:.04em}
+  .logo b{color:var(--palm-bright)}
+  .logo small{font-family:'Public Sans',sans-serif;font-weight:400;font-size:.8rem;color:#9aa39a;margin-left:6px}
+  .hdr-right{display:flex;align-items:center;gap:12px}
+  .lang{display:flex;border:1px solid #3a423a;border-radius:6px;overflow:hidden}
+  .lang button{background:none;border:none;color:#9aa39a;font:600 .75rem 'IBM Plex Mono',monospace;padding:6px 10px;cursor:pointer}
+  .lang button.on{background:var(--palm);color:#fff}
+  .hdr-wa{background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:6px;white-space:nowrap}
+
+  /* ---------- hero: apagón ---------- */
+  .hero{position:relative;background:var(--ink);color:#fff;padding:78px 5% 64px;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(76,191,94,.14) 50%,transparent 70%);transform:translateX(-100%);animation:sweep 2.2s .4s ease forwards;pointer-events:none}
+  @keyframes sweep{to{transform:translateX(100%)}}
+  @media (prefers-reduced-motion:reduce){.hero::after{animation:none}}
+  .hero-tag{font:600 .72rem 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:18px}
+  .hero h1{font-size:clamp(2.6rem,7.5vw,5rem);font-weight:800;max-width:760px;text-transform:uppercase}
+  .hero h1 em{font-style:normal;color:var(--palm-bright)}
+  .hero p{color:#c4c9c2;max-width:520px;margin:18px 0 30px;font-size:1.02rem}
+  .btn-wa{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:8px;font-size:1rem}
+  .hero .sub{display:block;margin-top:14px;font-size:.8rem;color:#8b928a}
+
+  /* ---------- trust strip ---------- */
+  .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));background:var(--palm);color:#fff}
+  .trust div{padding:18px 12px;text-align:center;border-right:1px solid rgba(255,255,255,.18)}
+  .trust div:last-child{border-right:none}
+  .trust strong{display:block;font-family:'Big Shoulders Display',sans-serif;font-size:1.5rem;font-weight:800}
+  .trust span{font-size:.76rem;opacity:.9}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 5%}
+  .kicker{font:600 .72rem 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--palm);margin-bottom:8px}
+  .sec-title{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;text-transform:uppercase;margin-bottom:8px}
+  .sec-sub{color:var(--gray);max-width:600px;margin-bottom:36px}
+
+  /* ---------- packages ---------- */
+  .pack-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:1080px;margin:0 auto}
+  .pack{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;display:flex;flex-direction:column;position:relative}
+  .pack.featured{border:2px solid var(--palm);box-shadow:0 8px 28px rgba(45,122,58,.12)}
+  .pack .flag{position:absolute;top:-12px;left:24px;background:var(--palm);color:#fff;font:600 .68rem 'IBM Plex Mono',monospace;letter-spacing:.1em;padding:4px 10px;border-radius:4px;text-transform:uppercase}
+  .pack h3{font-size:1.5rem;font-weight:800;text-transform:uppercase;margin-bottom:4px}
+  .pack .for{font-size:.85rem;color:var(--gray);margin-bottom:16px}
+  .pack ul{list-style:none;margin-bottom:18px;flex-grow:1}
+  .pack li{font-size:.86rem;padding:7px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px}
+  .pack li::before{content:"▸";color:var(--palm);flex-shrink:0}
+  .price{font:600 1.7rem 'IBM Plex Mono',monospace;color:var(--palm);margin-bottom:4px}
+  .price small{display:block;font:400 .74rem 'Public Sans',sans-serif;color:var(--gray)}
+  .todo{display:inline-block;background:#fdeecd;border:1px dashed var(--amber);color:#8a5a00;font:600 .68rem 'IBM Plex Mono',monospace;padding:3px 8px;border-radius:4px;margin-bottom:10px}
+  .pack .btn-wa{text-align:center;margin-top:14px;padding:12px}
+  .allin{max-width:1080px;margin:18px auto 0;background:#eef5ef;border:1px solid #cfe3d3;border-radius:8px;padding:14px 18px;font-size:.86rem;color:#20512a}
+
+  /* ---------- calculator (signature) ---------- */
+  .calc{background:var(--ink);color:#fff}
+  .calc .kicker{color:var(--amber)}
+  .calc .sec-sub{color:#aab2a9}
+  .calc-wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr;gap:32px}
+  @media(max-width:820px){.calc-wrap{grid-template-columns:1fr}}
+  .appl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+  .appl label{background:#1b221b;border:1px solid #2c352c;border-radius:8px;padding:14px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:border-color .15s}
+  .appl label:hover{border-color:var(--palm-bright)}
+  .appl input{width:18px;height:18px;accent-color:var(--palm-bright)}
+  .appl .nm{font-weight:600;font-size:.9rem}
+  .appl .w{display:block;font:500 .72rem 'IBM Plex Mono',monospace;color:#8b928a}
+  .result{background:#1b221b;border:1px solid #2c352c;border-radius:10px;padding:24px}
+  .result h3{font-size:1.2rem;text-transform:uppercase;margin-bottom:16px;color:var(--palm-bright)}
+  .rload{font:600 .95rem 'IBM Plex Mono',monospace;margin-bottom:18px}
+  .rrow{margin-bottom:16px}
+  .rrow .lbl{display:flex;justify-content:space-between;font-size:.82rem;margin-bottom:6px}
+  .rrow .hrs{font:600 1.05rem 'IBM Plex Mono',monospace;color:#fff}
+  .bar{height:10px;background:#2c352c;border-radius:5px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--palm),var(--palm-bright));border-radius:5px;transition:width .3s}
+  .warn{display:none;background:#3a2b10;border:1px solid var(--amber);color:#f5cf8e;font-size:.8rem;padding:10px 12px;border-radius:6px;margin-top:8px}
+  .warn.show{display:block}
+  .calc-note{font-size:.74rem;color:#79817a;margin-top:20px;max-width:1080px;margin-left:auto;margin-right:auto}
+
+  /* ---------- testimonial ---------- */
+  .testi{background:#fff}
+  .video-ph{max-width:760px;margin:0 auto;aspect-ratio:16/9;background:var(--ink);border-radius:var(--radius);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#9aa39a;gap:10px;border:1px solid var(--line)}
+  .video-ph .play{width:64px;height:64px;border-radius:50%;background:var(--palm);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem}
+  .video-ph p{font-size:.85rem}
+
+  /* ---------- why ---------- */
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1080px;margin:0 auto}
+  .why-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--palm);border-radius:8px;padding:20px}
+  .why-item h4{font-size:1rem;margin-bottom:6px}
+  .why-item p{font-size:.85rem;color:var(--gray)}
+
+  /* ---------- warranty ---------- */
+  .warr{background:var(--ink);color:#fff}
+  .warr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1080px;margin:0 auto}
+  .warr-item{border:1px solid #2c352c;border-radius:8px;padding:22px}
+  .warr-item strong{color:var(--palm-bright);display:block;margin-bottom:6px}
+  .warr-item p{font-size:.85rem;color:#aab2a9}
+
+  footer{background:#0a0d0a;color:#9aa39a;text-align:center;padding:28px 5%;font-size:.82rem}
+  footer a{color:var(--wa);text-decoration:none}
+
+  .sticky-wa{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Bir<b>S</b>ON <small>Electricity</small></div>
+  <div class="hdr-right">
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" class="on" onclick="setLang('es')">ES</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+    <a class="hdr-wa" href="https://wa.me/18493588613?text=Hola%2C%20quiero%20informacion%20sobre%20sistemas%20de%20energia" target="_blank">WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-tag mono">Las Galeras · Samaná · República Dominicana</div>
+  <h1><span data-es="Se fue la luz." data-en="The power's out.">Se fue la luz.</span><br><em data-es="En tu casa, no." data-en="Not in your house.">En tu casa, no.</em></h1>
+  <p data-es="Sistemas de respaldo con baterías de litio LiFePO4, instalados por un electricista certificado con 6 años de experiencia. Precio todo incluido: equipo + instalación profesional."
+     data-en="Backup power systems with LiFePO4 lithium batteries, installed by a certified electrician with 6 years of experience. All-in pricing: equipment + professional installation.">Sistemas de respaldo con baterías de litio LiFePO4, instalados por un electricista certificado con 6 años de experiencia. Precio todo incluido: equipo + instalación profesional.</p>
+  <a class="btn-wa" href="https://wa.me/18493588613?text=Hola%2C%20quiero%20una%20cotizacion" target="_blank" data-es="💬 Cotizar por WhatsApp" data-en="💬 Get a quote on WhatsApp">💬 Cotizar por WhatsApp</a>
+  <span class="sub" data-es="Respuesta el mismo día · Visita técnica en Las Galeras y zonas cercanas" data-en="Same-day reply · On-site visits in Las Galeras and nearby areas">Respuesta el mismo día · Visita técnica en Las Galeras y zonas cercanas</span>
+</section>
+
+<div class="trust">
+  <div><strong>6 <span data-es="años" data-en="years">años</span></strong><span data-es="de experiencia" data-en="of experience">de experiencia</span></div>
+  <div><strong>LiFePO4</strong><span data-es="6,000 ciclos de vida" data-en="6,000 charge cycles">6,000 ciclos de vida</span></div>
+  <div><strong data-es="Certificado" data-en="Certified">Certificado</strong><span data-es="electricista profesional" data-en="professional electrician">electricista profesional</span></div>
+  <div><strong data-es="Todo incluido" data-en="All inclusive">Todo incluido</strong><span data-es="equipo + instalación" data-en="equipment + installation">equipo + instalación</span></div>
+</div>
+
+<section id="paquetes">
+  <p class="kicker mono" data-es="Paquetes" data-en="Packages">Paquetes</p>
+  <h2 class="sec-title" data-es="Un precio. Todo incluido." data-en="One price. Everything included.">Un precio. Todo incluido.</h2>
+  <p class="sec-sub" data-es="Cada paquete incluye el equipo, los materiales y la instalación profesional. Sin sorpresas."
+     data-en="Every package includes the equipment, materials, and professional installation. No surprises.">Cada paquete incluye el equipo, los materiales y la instalación profesional. Sin sorpresas.</p>
+
+  <div class="pack-grid">
+    <div class="pack featured">
+      <span class="flag" data-es="Más pedido" data-en="Most popular">Más pedido</span>
+      <img src="img/baterias-wave.png" alt="Baterías LiFePO4 WAVE" style="width:100%;max-height:150px;object-fit:contain;background:#fff;border-radius:6px;margin-bottom:14px" loading="lazy">
+      <h3 data-es="Completo" data-en="Complete">Completo</h3>
+      <p class="for" data-es="El sistema estándar para casas y villas" data-en="The standard system for homes and villas">El sistema estándar para casas y villas</p>
+      <ul>
+        <li data-es="Inversor WAVE 3.8kW (24V)" data-en="WAVE 3.8kW inverter (24V)">Inversor WAVE 3.8kW (24V)</li>
+        <li data-es="2× Baterías LiFePO4 12V en serie (5,120Wh)" data-en="2× 12V LiFePO4 batteries in series (5,120Wh)">2× Baterías LiFePO4 12V en serie (5,120Wh)</li>
+        <li data-es="Instalación y configuración incluidas" data-en="Installation and setup included">Instalación y configuración incluidas</li>
+        <li data-es="Nevera + luces + abanicos + TV por horas" data-en="Fridge + lights + fans + TV for hours">Nevera + luces + abanicos + TV por horas</li>
+        <li data-es="Paneles solares disponibles bajo cotización" data-en="Solar panels available on quote">Paneles solares disponibles bajo cotización</li>
+      </ul>
+      <div class="price">RD$115,000 <small data-es="todo incluido, instalado" data-en="all-in, installed">todo incluido, instalado</small></div>
+      <a class="btn-wa" href="https://wa.me/18493588613?text=Hola%2C%20me%20interesa%20el%20sistema%20Completo" target="_blank" data-es="Cotizar Completo" data-en="Quote Complete">Cotizar Completo</a>
+    </div>
+
+    <div class="pack">
+      <h3 data-es="Completo + Solar" data-en="Complete + Solar">Completo + Solar</h3>
+      <p class="for" data-es="El sistema Completo cargado por el sol" data-en="The Complete system charged by the sun">El sistema Completo cargado por el sol</p>
+      <ul>
+        <li data-es="Todo el sistema Completo (inversor + 2 baterías, instalado)" data-en="Everything in Complete (inverter + 2 batteries, installed)">Todo el sistema Completo (inversor + 2 baterías, instalado)</li>
+        <li data-es="3× Paneles solares Kingtson 560W (1,680W)" data-en="3× Kingtson 560W solar panels (1,680W)">3× Paneles solares Kingtson 560W (1,680W)</li>
+        <li data-es="Recarga las baterías con el sol — apagones largos sin problema" data-en="Recharges the batteries with sunlight — long blackouts, no problem">Recarga las baterías con el sol — apagones largos sin problema</li>
+        <li data-es="Reduce tu factura eléctrica" data-en="Lowers your electricity bill">Reduce tu factura eléctrica</li>
+      </ul>
+      <div class="price">RD$142,000 <small data-es="equipo completo + instalación del sistema" data-en="full equipment + system installation">equipo completo + instalación del sistema</small></div>
+      <p style="font-size:.76rem;color:var(--gray);margin-bottom:4px" data-es="* La instalación de los paneles se cotiza aparte según el sitio (techo, estructura, distancia)." data-en="* Panel installation is quoted separately depending on the site (roof, structure, distance).">* La instalación de los paneles se cotiza aparte según el sitio (techo, estructura, distancia).</p>
+      <a class="btn-wa" href="https://wa.me/18493588613?text=Hola%2C%20me%20interesa%20el%20sistema%20Completo%20con%20paneles%20solares" target="_blank" data-es="Cotizar Completo + Solar" data-en="Quote Complete + Solar">Cotizar Completo + Solar</a>
+    </div>
+
+    <div class="pack">
+      <h3 data-es="Extendido" data-en="Extended">Extendido</h3>
+      <p class="for" data-es="El doble de duración: 4 baterías" data-en="Double the runtime: 4 batteries">El doble de duración: 4 baterías</p>
+      <ul>
+        <li data-es="Inversor WAVE 3.8kW (24V)" data-en="WAVE 3.8kW inverter (24V)">Inversor WAVE 3.8kW (24V)</li>
+        <li data-es="4× Baterías LiFePO4 12V (10,240Wh)" data-en="4× 12V LiFePO4 batteries (10,240Wh)">4× Baterías LiFePO4 12V (10,240Wh)</li>
+        <li data-es="Instalación y configuración incluidas" data-en="Installation and setup included">Instalación y configuración incluidas</li>
+        <li data-es="Apagones largos sin preocupación" data-en="Long blackouts, no worries">Apagones largos sin preocupación</li>
+      </ul>
+      <div class="price" data-es="Cotización" data-en="Custom quote">Cotización <small data-es="según proyecto" data-en="per project"></small></div>
+      <a class="btn-wa" href="https://wa.me/18493588613?text=Hola%2C%20me%20interesa%20el%20sistema%20Extendido%20de%204%20baterias" target="_blank" data-es="Cotizar Extendido" data-en="Quote Extended">Cotizar Extendido</a>
+    </div>
+
+    <div class="pack">
+      <h3>Premium ION</h3>
+      <p class="for" data-es="Para villas grandes y negocios de hospitalidad" data-en="For large villas and hospitality businesses">Para villas grandes y negocios de hospitalidad</p>
+      <ul>
+        <li data-es="Equipos premium marca ION" data-en="Premium ION equipment">Equipos premium marca ION</li>
+        <li data-es="Sistema dimensionado a tu consumo real" data-en="System sized to your real consumption">Sistema dimensionado a tu consumo real</li>
+        <li data-es="Opción de paneles solares" data-en="Solar panel option">Opción de paneles solares</li>
+        <li data-es="Visita técnica para cotización exacta" data-en="Site visit for an exact quote">Visita técnica para cotización exacta</li>
+      </ul>
+      <div class="price" data-es="Cotización" data-en="Custom quote">Cotización <small data-es="según proyecto" data-en="per project"></small></div>
+      <a class="btn-wa" href="https://wa.me/18493588613?text=Hola%2C%20me%20interesa%20el%20sistema%20Premium%20ION" target="_blank" data-es="Cotizar Premium" data-en="Quote Premium">Cotizar Premium</a>
+    </div>
+  </div>
+  <p class="allin" data-es="✔ Instalación incluida en el precio de cada paquete: cableado, breaker, montaje, configuración y prueba del sistema con el cliente presente."
+     data-en="✔ Installation included in every package price: wiring, breaker, mounting, configuration, and a full system test with you present.">✔ Instalación incluida en el precio de cada paquete: cableado, breaker, montaje, configuración y prueba del sistema con el cliente presente.</p>
+</section>
+
+<section class="calc" id="calculadora">
+  <p class="kicker mono" data-es="Calculadora" data-en="Calculator">Calculadora</p>
+  <h2 class="sec-title" data-es="¿Cuántas horas te dura?" data-en="How many hours will it last?">¿Cuántas horas te dura?</h2>
+  <p class="sec-sub" data-es="Marca lo que quieres mantener encendido durante el apagón y mira la duración estimada con cada paquete."
+     data-en="Tick what you want to keep running during a blackout and see the estimated runtime for each package.">Marca lo que quieres mantener encendido durante el apagón y mira la duración estimada con cada paquete.</p>
+
+  <div class="calc-wrap">
+    <div class="appl" id="appliances">
+      <label><input type="checkbox" data-w="80" checked><span><span class="nm" data-es="Luces LED (10 bombillas)" data-en="LED lights (10 bulbs)">Luces LED (10 bombillas)</span><span class="w mono">~80W</span></span></label>
+      <label><input type="checkbox" data-w="100" checked><span><span class="nm" data-es="2 abanicos" data-en="2 fans">2 abanicos</span><span class="w mono">~100W</span></span></label>
+      <label><input type="checkbox" data-w="100"><span><span class="nm" data-es="Nevera (promedio)" data-en="Fridge (average)">Nevera (promedio)</span><span class="w mono">~100W</span></span></label>
+      <label><input type="checkbox" data-w="90"><span><span class="nm" data-es="TV + router" data-en="TV + router">TV + router</span><span class="w mono">~90W</span></span></label>
+      <label><input type="checkbox" data-w="60"><span><span class="nm" data-es="Laptop + celulares" data-en="Laptop + phones">Laptop + celulares</span><span class="w mono">~60W</span></span></label>
+      <label><input type="checkbox" data-w="600"><span><span class="nm" data-es="Bomba de agua (uso corto)" data-en="Water pump (short use)">Bomba de agua (uso corto)</span><span class="w mono">~600W</span></span></label>
+    </div>
+
+    <div class="result">
+      <h3 data-es="Duración estimada" data-en="Estimated runtime">Duración estimada</h3>
+      <div class="rload mono"><span data-es="Carga total:" data-en="Total load:">Carga total:</span> <span id="totW">180</span>W</div>
+      <div class="rrow">
+        <div class="lbl"><span data-es="Sistema Completo (2 baterías)" data-en="Complete system (2 batteries)">Sistema Completo (2 baterías)</span><span class="hrs" id="hB">—</span></div>
+        <div class="bar"><i id="bB" style="width:0"></i></div>
+      </div>
+      <div class="rrow">
+        <div class="lbl"><span data-es="Sistema Extendido (4 baterías)" data-en="Extended system (4 batteries)">Sistema Extendido (4 baterías)</span><span class="hrs" id="hC">—</span></div>
+        <div class="bar"><i id="bC" style="width:0"></i></div>
+      </div>
+      <div class="warn" id="warn" data-es="⚠️ Carga alta: para más de 1,000W continuos, recomendamos el paquete Premium ION dimensionado a tu consumo."
+           data-en="⚠️ High load: for more than 1,000W continuous, we recommend the Premium ION package sized to your consumption.">⚠️ Carga alta: para más de 1,000W continuos, recomendamos el paquete Premium ION dimensionado a tu consumo.</div>
+    </div>
+  </div>
+  <p class="calc-note" data-es="Sistema de 24V: las baterías de 12V se instalan en pares (serie). Estimaciones basadas en 80% de descarga útil LiFePO4 (Completo: ~4,096Wh útiles · Extendido: ~8,192Wh útiles). La nevera cicla on/off, lo que puede extender la duración real. No recomendado: aire acondicionado, lavadora, microondas, calentador de agua."
+     data-en="24V system: 12V batteries are installed in pairs (series). Estimates based on 80% usable LiFePO4 discharge (Complete: ~4,096Wh usable · Extended: ~8,192Wh usable). Fridges cycle on/off, which can extend real runtime. Not recommended: air conditioning, washing machine, microwave, water heater.">Sistema de 24V: las baterías de 12V se instalan en pares (serie). Estimaciones basadas en 80% de descarga útil LiFePO4 (Completo: ~4,096Wh útiles · Extendido: ~8,192Wh útiles). La nevera cicla on/off, lo que puede extender la duración real. No recomendado: aire acondicionado, lavadora, microondas, calentador de agua.</p>
+</section>
+
+<section class="testi">
+  <p class="kicker mono" data-es="Trabajos reales" data-en="Real work">Trabajos reales</p>
+  <h2 class="sec-title" data-es="Instalaciones hechas por BirSON" data-en="Installations by BirSON">Instalaciones hechas por BirSON</h2>
+  <p class="sec-sub" data-es="Fotos de instalaciones reales en Las Galeras y Samaná — no fotos de catálogo." data-en="Photos of real installations in Las Galeras and Samaná — not catalog pictures.">Fotos de instalaciones reales en Las Galeras y Samaná — no fotos de catálogo.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;max-width:1080px;margin:0 auto 56px">
+    <img src="img/instalacion-1.jpg" alt="Instalación real BirSON — inversor y baterías" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line)" loading="lazy">
+    <img src="img/instalacion-2.jpg" alt="Instalación real BirSON — sistema de respaldo" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line)" loading="lazy">
+    <img src="img/instalacion-3.jpg" alt="Instalación real BirSON — cableado profesional" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line)" loading="lazy">
+    <img src="img/instalacion-4.jpg" alt="Instalación real BirSON — trabajo reciente" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line)" loading="lazy">
+  </div>
+
+  <p class="kicker mono" data-es="Clientes reales" data-en="Real clients">Clientes reales</p>
+  <h2 class="sec-title" data-es="Lo que dicen nuestros clientes" data-en="What our clients say">Lo que dicen nuestros clientes</h2>
+  <p class="sec-sub" data-es="Instalaciones reales en Las Galeras y Samaná." data-en="Real installations in Las Galeras and Samaná.">Instalaciones reales en Las Galeras y Samaná.</p>
+  <video controls preload="metadata" playsinline
+         style="display:block;max-height:520px;max-width:100%;width:auto;margin:0 auto;border-radius:10px;border:1px solid var(--line);background:#000">
+    <source src="testimonio-cliente.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section>
+  <p class="kicker mono" data-es="Por qué BirSON" data-en="Why BirSON">Por qué BirSON</p>
+  <h2 class="sec-title" data-es="No solo vendemos cajas" data-en="We don't just sell boxes">No solo vendemos cajas</h2>
+  <p class="sec-sub" data-es="La diferencia entre un sistema que dura años y uno que da problemas está en la instalación."
+     data-en="The difference between a system that lasts years and one that causes problems is the installation.">La diferencia entre un sistema que dura años y uno que da problemas está en la instalación.</p>
+  <div class="why-grid">
+    <div class="why-item"><h4 data-es="⚡ Electricista certificado" data-en="⚡ Certified electrician">⚡ Electricista certificado</h4><p data-es="6 años instalando sistemas en República Dominicana. Cada instalación cumple con normas de seguridad." data-en="6 years installing systems in the Dominican Republic. Every installation meets safety standards.">6 años instalando sistemas en República Dominicana. Cada instalación cumple con normas de seguridad.</p></div>
+    <div class="why-item"><h4 data-es="🔋 Tecnología LiFePO4" data-en="🔋 LiFePO4 technology">🔋 Tecnología LiFePO4</h4><p data-es="Baterías de litio con 6,000 ciclos: duran años más que las de ácido-plomo y no requieren mantenimiento." data-en="Lithium batteries rated for 6,000 cycles: they last years longer than lead-acid and need no maintenance.">Baterías de litio con 6,000 ciclos: duran años más que las de ácido-plomo y no requieren mantenimiento.</p></div>
+    <div class="why-item"><h4 data-es="🔧 Instalación profesional" data-en="🔧 Professional installation">🔧 Instalación profesional</h4><p data-es="Cableado, breaker y configuración incluidos en el precio. Probamos el sistema contigo antes de irnos." data-en="Wiring, breaker, and configuration included in the price. We test the system with you before we leave.">Cableado, breaker y configuración incluidos en el precio. Probamos el sistema contigo antes de irnos.</p></div>
+    <div class="why-item"><h4 data-es="🏝️ Local en Samaná" data-en="🏝️ Local in Samaná">🏝️ Local en Samaná</h4><p data-es="Estamos en Las Galeras. Si algo pasa, llegamos — no somos un vendedor de otra provincia." data-en="We're in Las Galeras. If something happens, we show up — we're not a seller from another province.">Estamos en Las Galeras. Si algo pasa, llegamos — no somos un vendedor de otra provincia.</p></div>
+  </div>
+</section>
+
+<section class="warr">
+  <p class="kicker mono" data-es="Garantía" data-en="Warranty">Garantía</p>
+  <h2 class="sec-title" data-es="Respaldado por escrito" data-en="Backed in writing">Respaldado por escrito</h2>
+  <div class="warr-grid" style="margin-top:32px">
+    <div class="warr-item"><strong data-es="Inversor" data-en="Inverter">Inversor</strong><p data-es="1 año de garantía completa WAVE." data-en="1-year full WAVE warranty.">1 año de garantía completa WAVE.</p></div>
+    <div class="warr-item"><strong data-es="Baterías" data-en="Batteries">Baterías</strong><p data-es="2 años de garantía completa · hasta 5 años de garantía parcial según condición y política del fabricante." data-en="2-year full warranty · up to 5 years partial warranty depending on condition and manufacturer policy.">2 años de garantía completa · hasta 5 años de garantía parcial según condición y política del fabricante.</p></div>
+    <div class="warr-item"><strong data-es="Instalación" data-en="Installation">Instalación</strong><p data-es="Garantía sobre el trabajo de instalación realizado por BirSON." data-en="Workmanship warranty on every BirSON installation.">Garantía sobre el trabajo de instalación realizado por BirSON.</p></div>
+  </div>
+</section>
+
+<footer>
+  <strong style="color:#fff">BirSON Electricity</strong> · Las Galeras, Samaná, RD<br><br>
+  <a href="https://wa.me/18493588613">💬 WhatsApp: +1 849 358 8613</a> · <a href="https://www.facebook.com/BirsunProjects" target="_blank">Facebook: Birsun Projects</a>
+</footer>
+
+<a class="sticky-wa" href="https://wa.me/18493588613?text=Hola%2C%20quiero%20informacion" target="_blank" aria-label="WhatsApp">💬</a>
+
+<script>
+  // ---- language toggle ----
+  function setLang(lang){
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-es]').forEach(el=>{
+      const t = el.getAttribute('data-'+lang);
+      if(t !== null) el.textContent = t;
+    });
+    document.getElementById('btn-es').classList.toggle('on', lang==='es');
+    document.getElementById('btn-en').classList.toggle('on', lang==='en');
+  }
+
+  // ---- runtime calculator ----
+  const USABLE_BASIC = 4096;    // Wh — Completo: 2 x 12V baterías en serie (5,120Wh @ 80%)
+  const USABLE_COMPLETE = 8192; // Wh — Extendido: 4 baterías (10,240Wh @ 80%)
+  const MAX_HOURS_BAR = 24;
+
+  function fmtHours(h, lang){
+    if(h >= 24) return lang==='en' ? '24h+' : '24h+';
+    if(h >= 1) return h.toFixed(1)+' h';
+    return Math.round(h*60)+' min';
+  }
+  function recalc(){
+    const lang = document.documentElement.lang || 'es';
+    let w = 0;
+    document.querySelectorAll('#appliances input:checked').forEach(i=> w += parseInt(i.dataset.w,10));
+    document.getElementById('totW').textContent = w;
+    const hB = w>0 ? USABLE_BASIC/w : 0;
+    const hC = w>0 ? USABLE_COMPLETE/w : 0;
+    document.getElementById('hB').textContent = w>0 ? fmtHours(hB,lang) : '—';
+    document.getElementById('hC').textContent = w>0 ? fmtHours(hC,lang) : '—';
+    document.getElementById('bB').style.width = Math.min(hB/MAX_HOURS_BAR,1)*100+'%';
+    document.getElementById('bC').style.width = Math.min(hC/MAX_HOURS_BAR,1)*100+'%';
+    document.getElementById('warn').classList.toggle('show', w > 1000);
+  }
+  document.querySelectorAll('#appliances input').forEach(i=> i.addEventListener('change', recalc));
+  recalc();
+</script>
+</body>
+</html>
