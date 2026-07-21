@@ -1,0 +1,21 @@
+{
+  "name": "birson-electricity",
+  "version": "1.0.0",
+  "description": "BirSON Electricity - Sistemas de respaldo con baterías",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step required for static site'",
+    "postinstall": "echo 'Dependencies installed successfully'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "electricity",
+    "backup-power",
+    "batteries"
+  ],
+  "author": "BirSON",
+  "license": "ISC"
+}
